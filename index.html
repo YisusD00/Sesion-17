@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Clases de Rol en World of Warcraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Las Clases de Rol en World of Warcraft</h1>
+        <p>En World of Warcraft, los jugadores asumen diferentes roles dentro de los grupos y bandas para superar desafíos. Estos roles se dividen en tres clases principales: Tanque, Sanador y DPS. Cada uno cumple una función vital para el éxito del equipo.</p>
+
+        <!-- MENÚ -->
+        <div class="menu-container">
+            <nav>
+                <a href="#tanque">Tanque</a>
+                <a href="#sanador">Sanador</a>
+                <a href="#dps">DPS</a>
+                <a href="#ranking">Ranking</a>
+                <a href="#encuesta">Encuesta</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="tanque">
+            <h2>Tanque (Tank)</h2>
+            <p>El tanque recibe la mayor parte del daño enemigo y mantiene el agro para proteger a su equipo.</p>
+            <img src="./img/tank.png" alt="Tanque" width="200px">
+            <div class="class-cards">
+                <div class="card">Druida Guardián</div>
+                <div class="card">Cazador de Demonios Venganza</div>
+                <div class="card">Caballero de la Muerte Sangre</div>
+            </div>
+            <a class="game-link" href="https://www.archon.gg/wow/builds/guardian/druid/mythic-plus/overview/10/all-dungeons/this-week" target="_blank">Ver guía de Tanque</a>
+        </section>
+
+        <section id="sanador">
+            <h2>Sanador (Healer)</h2>
+            <p>El sanador mantiene con vida al grupo restaurando su salud durante los combates.</p>
+            <img src="./img/heal.png" alt="Sanador" width="200px">
+            <div class="class-cards">
+                <div class="card">Druida Restauración</div>
+                <div class="card">Sacerdote Disciplina</div>
+                <div class="card">Chamán Restauración</div>
+            </div>
+            <a class="game-link" href="https://www.archon.gg/wow/builds/restoration/druid/mythic-plus/overview/10/all-dungeons/this-week" target="_blank">Ver guía de Sanador</a>
+        </section>
+
+        <section id="dps">
+            <h2>DPS (Daño por Segundo)</h2>
+            <p>Los personajes DPS infligen daño a los enemigos y ayudan en las mecánicas del combate.</p>
+            <img src="./img/Dps.png" alt="DPS" width="200px">
+            <div class="class-cards">
+                <div class="card">Druida Balance</div>
+                <div class="card">Caballero de la Muerte Escarcha</div>
+                <div class="card">Paladín Reprensión</div>
+            </div>
+            <a class="game-link" href="https://www.archon.gg/wow/builds/balance/druid/mythic-plus/overview/10/all-dungeons/this-week" target="_blank">Ver guía de DPS</a>
+        </section>
+
+        <section id="ranking">
+            <h2>Ranking de Clases de World of Warcraft</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tier</th>
+                        <th>Clases Ejemplares</th>
+                        <th>Descripción General</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Tier S</strong></td>
+                        <td>Paladín, Druida, Mago</td>
+                        <td>Clases muy versátiles, con alto rendimiento en múltiples roles.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tier A</strong></td>
+                        <td>Guerrero, Sacerdote, Cazador</td>
+                        <td>Fuertes en sus roles específicos, con buen equilibrio y utilidad en grupo.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tier B</strong></td>
+                        <td>Pícaro, Chamán, Brujo</td>
+                        <td>Clases útiles pero con menor versatilidad o dependencia de equipo.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="encuesta">
+            <h2>¿Cuál es tu clase favorita en World of Warcraft?</h2>
+            <form id="encuesta-form" action="#" method="post">
+                <label for="clase">Selecciona una clase:</label>
+                <select name="clase" id="clase" required>
+                    <option value="" selected disabled>-- Elige una clase --</option>
+                    <option value="guerrero">Guerrero</option>
+                    <option value="paladin">Paladín</option>
+                    <option value="cazador">Cazador</option>
+                    <option value="picaro">Pícaro</option>
+                    <option value="sacerdote">Sacerdote</option>
+                    <option value="caballero_de_la_muerte">Caballero de la Muerte</option>
+                    <option value="chaman">Chamán</option>
+                    <option value="mago">Mago</option>
+                    <option value="brujo">Brujo</option>
+                    <option value="monje">Monje</option>
+                    <option value="druida">Druida</option>
+                    <option value="cazador_de_demonios">Cazador de Demonios</option>
+                    <option value="evocador">Evocador</option>
+                </select>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 World of Warcraft Fanpage | Diseñado por Jesús David🎮</p>
+            <p>Contacto:
+                <a href="mailto:contacto@wowfanpage.com">contacto@wowfanpage.com</a> | Tel: +57 300 123 4567
+            </p>
+            <div class="social">
+                <a href="https://facebook.com" target="_blank">Facebook</a> |
+                <a href="https://twitter.com" target="_blank">Twitter</a> |
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
